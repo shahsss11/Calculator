@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практическая работа №6</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="college-header">
+        <div class="logo">Колледж IT</div>
+        <nav class="nav-links">
+            <a href="../index.html">Главная страница</a>
+            <a href="../practice/index.html">Практическая №5</a>
+            <a href="#" class="active">Практическая №6</a>
+        </nav>
+    </header>
+
+    <main class="content">
+        <div class="card">
+            <h1 id="title">Привет, мир!</h1>
+            <button id="changeTextBtn">Изменить текст</button>
+        </div>
+
+        <div class="card">
+            <button id="themeButton">Сменить тему</button>
+        </div>
+
+        <div class="card">
+            <button id="showButton">Показать / Скрыть инфо</button>
+            <p id="info" class="hidden">Этот текст можно скрывать и показывать!</p>
+        </div>
+
+        <div class="card">
+            <input type="text" id="userInput" placeholder="Введите текст (макс. 50)..." maxlength="50">
+            <p>Превью: <span id="preview"></span></p>
+            <p>Символов: <span id="counter">0</span> / 50</p>
+        </div>
+
+        <div class="card">
+            <button id="addBtn">Добавить абзац</button>
+            <button id="removeBtn">Удалить последний</button>
+            <div id="container"></div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

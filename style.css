@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f3f4f6;
+    color: #1f2937;
+    transition: background 0.3s, color 0.3s;
+}
+
+.card {
+    background: white;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+body.dark {
+    background: #111827;
+    color: white;
+}
+
+body.dark .card {
+    background: #1f2937;
+}
+
+.hidden {
+    display: none;
+}
+
+input {
+    padding: 8px;
+    width: 100%;
+    max-width: 300px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 8px 15px;
+    cursor: pointer;
+    margin-right: 5px;
+    margin-bottom: 5px;
+}
+
+.limit-exceeded {
+    color: red;
+    font-weight: bold;
+}
+
+/* Единая шапка навигации */
+header, .college-header {
+    background-color: #1e3a8a; /* Тёмно-синий цвет */
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+nav a, .nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+nav a:hover, .nav-links a:hover, .nav-links a.active {
+    color: #93c5fd; /* Подсветка ссылки */
+    text-decoration: underline;
+}
